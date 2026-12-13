@@ -45,7 +45,7 @@ def test_prodajalec_odda_oglas_in_ga_najde_med_svojimi(page: Page, api):
     page.get_by_role("link", name="Moji oglasi").click()
     page.reload()
     vrstica = page.locator("#mine tr", has_text="Galaxy Explorer")
-    expect(vrstica).to_contain_text("v pregledu")
+    expect(vrstica).to_contain_text("objavljen")
     expect(vrstica).to_contain_text("59,90")
 
 
