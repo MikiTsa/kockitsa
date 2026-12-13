@@ -25,3 +25,7 @@ coverage-frontend/
 
 # Lokalne nastavitve agenta
 .claude/settings.local.json
+
+# Rezultati testov E2E
+test-results/
+e2e-rezultati/
